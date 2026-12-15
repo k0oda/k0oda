@@ -18,11 +18,11 @@ DS | @dak0oda
 ```fortran
 LEETCODE
 ---------------
-Solved : 32 / 4142
+Solved : 32 / 4143
 Easy   : 23   [█░░░░░░░░░]
 Medium : 8    [█░░░░░░░░░]
 Hard   : 1    [█░░░░░░░░░]
-Rank   : #3,645,074
+Rank   : #3,646,903
 ```
 <!-- LEETCODE:END -->
 
